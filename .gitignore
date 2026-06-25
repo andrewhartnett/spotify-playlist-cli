@@ -1,0 +1,30 @@
+# Node dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local token/cache artifacts
+.spotify-token-cache.json
+
+# Generated outputs and personal data
+*.json
+*.csv
+*.txt
+
+# Keep project docs tracked
+!AGENTS.md
+!README.md
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS/editor noise
+.DS_Store
+.vscode/
+.idea/
